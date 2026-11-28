@@ -1,0 +1,61 @@
+review_id,product_category,product_name,review_text,rating,sentiment,review_date
+R0001,Electronics,Wireless headphones,"Sound is crisp, the fit is comfortable, and the battery lasts all day.",5,positive,2025-01-03
+R0002,Electronics,Wireless headphones,"Easy to pair with my phone and the controls respond immediately.",5,positive,2025-01-08
+R0003,Electronics,Wireless headphones,"Clear calls and surprisingly rich bass for such a small headset.",4,positive,2025-01-14
+R0004,Electronics,Wireless headphones,"The case is compact and charging has been reliable so far.",4,positive,2025-01-21
+R0005,Electronics,Wireless headphones,"Noise cancellation works well on the train and setup took minutes.",5,positive,2025-02-02
+R0006,Electronics,Wireless headphones,"Comfortable for long meetings, with stable Bluetooth and balanced sound.",5,positive,2025-02-09
+R0007,Electronics,Wireless headphones,"Good microphone quality and no dropouts during my commute.",4,positive,2025-02-15
+R0008,Electronics,Wireless headphones,"The battery indicator is accurate and the headphones charge quickly.",4,positive,2025-02-22
+R0009,Electronics,Wireless headphones,"Lightweight design, simple pairing, and excellent sound for the price.",5,positive,2025-03-04
+R0010,Electronics,Wireless headphones,"Music sounds detailed and the ear cups stay comfortable all afternoon.",5,positive,2025-03-11
+R0011,Electronics,Wireless headphones,"Reliable connection and a microphone that makes calls easy to understand.",4,positive,2025-03-18
+R0012,Electronics,Wireless headphones,"Fast charging and impressive battery life make these great for travel.",5,positive,2025-03-26
+R0013,Home,Insulated travel mug,"Keeps coffee hot for hours and the lid has not leaked in my bag.",5,positive,2025-01-05
+R0014,Home,Insulated travel mug,"The handle feels sturdy and the mug fits perfectly in my car cup holder.",4,positive,2025-01-12
+R0015,Home,Insulated travel mug,"Easy to clean, comfortable to hold, and excellent heat retention.",5,positive,2025-01-19
+R0016,Home,Insulated travel mug,"The lid seals tightly and the stainless steel finish looks great.",5,positive,2025-01-28
+R0017,Home,Insulated travel mug,"Coffee stays warm through my morning commute and the mug is lightweight.",4,positive,2025-02-05
+R0018,Home,Insulated travel mug,"No spills so far, even when carried sideways in a backpack.",5,positive,2025-02-13
+R0019,Home,Insulated travel mug,"The opening is easy to drink from and cleaning takes very little effort.",4,positive,2025-02-20
+R0020,Home,Insulated travel mug,"Keeps tea hot, feels durable, and the lid clicks securely into place.",5,positive,2025-03-02
+R0021,Home,Insulated travel mug,"Great size for the office and the outside stays cool to the touch.",4,positive,2025-03-10
+R0022,Home,Insulated travel mug,"Leakproof lid and solid insulation make this my favorite travel cup.",5,positive,2025-03-19
+R0023,Beauty,Face moisturizer,"Absorbs quickly, feels gentle on sensitive skin, and has a pleasant light scent.",5,positive,2025-01-07
+R0024,Beauty,Face moisturizer,"My skin feels hydrated without a greasy finish, and a little goes a long way.",5,positive,2025-01-16
+R0025,Beauty,Face moisturizer,"The pump is convenient and the formula works well under makeup.",4,positive,2025-01-24
+R0026,Beauty,Face moisturizer,"No irritation after daily use and the texture is smooth and lightweight.",5,positive,2025-02-04
+R0027,Beauty,Face moisturizer,"Moisturizes dry patches overnight without clogging my pores.",4,positive,2025-02-12
+R0028,Beauty,Face moisturizer,"The fragrance is subtle, the container is easy to use, and my skin feels softer.",5,positive,2025-02-19
+R0029,Beauty,Face moisturizer,"Gentle ingredients and a non-sticky finish make this great for daytime.",4,positive,2025-03-01
+R0030,Beauty,Face moisturizer,"Hydration lasts all day and the cream has not caused any breakouts.",5,positive,2025-03-09
+R0031,Electronics,Wireless headphones,"The sound is muffled and the Bluetooth connection keeps dropping.",1,negative,2025-01-04
+R0032,Electronics,Wireless headphones,"Battery drains in two hours and the headset takes forever to charge.",1,negative,2025-01-10
+R0033,Electronics,Wireless headphones,"Uncomfortable ear cups and a weak microphone make calls frustrating.",2,negative,2025-01-17
+R0034,Electronics,Wireless headphones,"Pairing fails repeatedly and the buttons are difficult to operate.",1,negative,2025-01-25
+R0035,Electronics,Wireless headphones,"Noise cancellation barely works and music sounds flat and tinny.",2,negative,2025-02-03
+R0036,Electronics,Wireless headphones,"The case arrived broken and one side stopped playing after a week.",1,negative,2025-02-10
+R0037,Electronics,Wireless headphones,"Calls sound distorted, Bluetooth disconnects, and the battery is poor.",1,negative,2025-02-17
+R0038,Electronics,Wireless headphones,"Too tight for long use and the charging port feels loose.",2,negative,2025-02-24
+R0039,Electronics,Wireless headphones,"Audio cuts out near my laptop and the controls do not respond.",1,negative,2025-03-05
+R0040,Electronics,Wireless headphones,"The headset will not stay paired and its microphone is almost unusable.",1,negative,2025-03-13
+R0041,Electronics,Wireless headphones,"Battery life is disappointing and the ear pads became uncomfortable quickly.",2,negative,2025-03-20
+R0042,Electronics,Wireless headphones,"Charging is unreliable, connection drops often, and the sound is weak.",1,negative,2025-03-28
+R0043,Home,Insulated travel mug,"The lid leaks everywhere and my coffee was cold before I reached work.",1,negative,2025-01-06
+R0044,Home,Insulated travel mug,"Poor insulation, a loose handle, and a lid that is hard to clean.",2,negative,2025-01-14
+R0045,Home,Insulated travel mug,"Coffee spills through the seal and the outside gets hot to hold.",1,negative,2025-01-22
+R0046,Home,Insulated travel mug,"The mug does not fit my cup holder and the lid will not close securely.",2,negative,2025-01-30
+R0047,Home,Insulated travel mug,"Leaked in my backpack, cooled quickly, and left a metallic taste.",1,negative,2025-02-07
+R0048,Home,Insulated travel mug,"The handle broke after a few days and washing the lid is difficult.",1,negative,2025-02-15
+R0049,Home,Insulated travel mug,"Not leakproof at all and the drink stays warm for less than an hour.",1,negative,2025-02-23
+R0050,Home,Insulated travel mug,"The lid sticks, the mug is awkward to clean, and it feels cheaply made.",2,negative,2025-03-03
+R0051,Home,Insulated travel mug,"The seal failed on day one and coffee leaked onto my desk.",1,negative,2025-03-12
+R0052,Home,Insulated travel mug,"Insulation is ineffective and the lid comes loose while drinking.",2,negative,2025-03-21
+R0053,Beauty,Face moisturizer,"Caused redness and itching, and the fragrance is far too strong.",1,negative,2025-01-09
+R0054,Beauty,Face moisturizer,"Greasy texture, clogged pores, and no improvement in dry skin.",1,negative,2025-01-18
+R0055,Beauty,Face moisturizer,"The pump stopped working and the cream irritated my sensitive skin.",2,negative,2025-01-26
+R0056,Beauty,Face moisturizer,"Strong perfume, sticky finish, and my skin felt dry an hour later.",1,negative,2025-02-06
+R0057,Beauty,Face moisturizer,"This caused breakouts and the jar is difficult to open.",1,negative,2025-02-14
+R0058,Beauty,Face moisturizer,"Too oily for daytime and the scent gave me a headache.",2,negative,2025-02-21
+R0059,Beauty,Face moisturizer,"No hydration, unpleasant fragrance, and the product feels irritating.",1,negative,2025-03-06
+R0060,Beauty,Face moisturizer,"The formula pilled under makeup and made my skin feel tight.",2,negative,2025-03-15
